@@ -7,7 +7,7 @@ type MovieGridProps = {
 };
 
 export function MovieGrid({ movies, onSelect }: MovieGridProps) {
-  return movies.length > 0 ? (
+  return (
     <ul className={styles.grid}>
       {movies.map((movie) => (
         <li key={movie.id}>
@@ -31,5 +31,5 @@ export function MovieGrid({ movies, onSelect }: MovieGridProps) {
         </li>
       ))}
     </ul>
-  ) : null;
+  );
 }
